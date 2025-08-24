@@ -1,0 +1,471 @@
+{
+	"info": {
+		"_postman_id": "e5ed8283-ec6c-4951-9fd2-50ca81c2977f",
+		"name": "MechanicApp",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "45944903"
+	},
+	"item": [
+		{
+			"name": "Create new customer",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"first_name\": \"Alice\",\r\n    \"last_name\": \"Johnson\",\r\n    \"email\": \"alice.johnson@example.com\",\r\n    \"phone\": \"555-123-4567\",\r\n    \"address\": \"123 Maple St, Springfield, IL, 62701\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:5000/customers",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"customers"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": " Get list of customers",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"first_name\": \"Alice\",\r\n    \"last_name\": \"Johnson\",\r\n    \"email\": \"alice.johnson@example.com\",\r\n    \"phone\": \"555-123-4567\",\r\n    \"address\": \"123 Maple St, Springfield, IL, 62701\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:5000/customers",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"customers"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": " Get specific customer (id=2)",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"first_name\": \"Alice\",\r\n    \"last_name\": \"Johnson\",\r\n    \"email\": \"alice.johnson@example.com\",\r\n    \"phone\": \"555-123-4567\",\r\n    \"address\": \"123 Maple St, Springfield, IL, 62701\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:5000/customers/2",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"customers",
+						"2"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete Customer (use customer id)",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"first_name\": \"Alice\",\r\n    \"last_name\": \"Johnson\",\r\n    \"email\": \"alice.johnson@example.com\",\r\n    \"phone\": \"555-123-4567\",\r\n    \"address\": \"123 Maple St, Springfield, IL, 62701\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:5000/customers/3",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"customers",
+						"3"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update existing customer (use customer id)",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"first_name\": \"Alice\",\r\n    \"last_name\": \"Johnson-Smith\",\r\n    \"email\": \"alice.johnson@example.com\",\r\n    \"phone\": \"555-999-8888\",\r\n    \"address\": \"999 Updated Blvd, Springfield, IL, 62706\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:5000/customers/3",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"customers",
+						"3"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create new mechanic",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"first_name\": \"Tony\",\r\n    \"last_name\": \"Johnson\",\r\n    \"email\": \"Tony.johnson@example.com\",\r\n    \"password\": \"itsagoodday\",\r\n    \"salary\": 60000.00,\r\n    \"address\": \"123 Maple St, Springfield, IL, 62701\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:5000/mechanics",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"mechanics"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get list of mechanics",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"first_name\": \"Tony\",\r\n    \"last_name\": \"Johnson\",\r\n    \"email\": \"Tony.johnson@example.com\",\r\n    \"password\": \"itsagoodday\",\r\n    \"salary\": 60000.00,\r\n    \"address\": \"123 Maple St, Springfield, IL, 62701\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:5000/mechanics",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"mechanics"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get specific mechanic (use mechanic id)",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"first_name\": \"Tony\",\r\n    \"last_name\": \"Johnson\",\r\n    \"email\": \"Tony.johnson@example.com\",\r\n    \"password\": \"itsagoodday\",\r\n    \"salary\": 60000.00,\r\n    \"address\": \"123 Maple St, Springfield, IL, 62701\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:5000/mechanics/3",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"mechanics",
+						"3"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete specific mechanic (use mechanic id)",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"first_name\": \"Tony\",\r\n    \"last_name\": \"Johnson\",\r\n    \"email\": \"Tony.johnson@example.com\",\r\n    \"password\": \"itsagoodday\",\r\n    \"salary\": 60000.00,\r\n    \"address\": \"123 Maple St, Springfield, IL, 62701\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:5000/mechanics/5",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"mechanics",
+						"5"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update specific mechanic (use mechanic id)",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"first_name\": \"Michael\",\r\n    \"last_name\": \"Clark\",\r\n    \"email\": \"michael.clark@example.com\",\r\n    \"password\": \"NewSecurePass456\",\r\n    \"salary\": 58000.0,\r\n    \"address\": \"456 Updated Garage Lane, Springfield, IL, 62707\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:5000/mechanics/4",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"mechanics",
+						"4"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get a list of service tickets",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"first_name\": \"Michael\",\r\n    \"last_name\": \"Clark\",\r\n    \"email\": \"michael.clark@example.com\",\r\n    \"password\": \"NewSecurePass456\",\r\n    \"salary\": 58000.0,\r\n    \"address\": \"456 Updated Garage Lane, Springfield, IL, 62707\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:5000/services",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"services"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create new service ticket",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"customer_id\": 3,\r\n    \"service_desc\": \"Engine diagnostic and tune-up\",\r\n    \"price\": 300.00,\r\n    \"VIN\": \"2C4RDGBG5ER123456\",\r\n    \"service_date\": \"2025-08-22\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:5000/services",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"services"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Assign mechanic (service ID, then mechanic ID)",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:5000/services/1/assign-mechanic/1",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"services",
+						"1",
+						"assign-mechanic",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Remove mechanic (service ID, then mechanic ID)",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:5000/services/2/remove-mechanic/7",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"services",
+						"2",
+						"remove-mechanic",
+						"7"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
